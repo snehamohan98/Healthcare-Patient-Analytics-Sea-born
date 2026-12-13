@@ -1,2 +1,10 @@
 # Healthcare-Patient-Analytics-Sea-born
 Healthcare patient dataset cleaning,preprocessing ,analysis and visualization using Excel and Power BI
+#### Project Overview
+This project focuses on cleaning, preprocessing, and analyzing healthcare patient data using Microsoft Excel. The objective is to prepare the dataset for accurate analysis and create meaningful insights through PivotTables and charts.
+#### About the Dataset
+The Healthcare Patient Analytics Dataset contains 5,000 rows and 12 columns. It provides healthcare-related information about patients, their hospital visits, treatments, and recovery details. The dataset includes the following columns: Patient ID, Visit Date, Age Group, Gender, Region, Department, Treatment Type, Visit Type, Length of Stay, Treatment Cost, Recovery Score, and Readmission Risk. This dataset helps analyze patient demographics, treatment costs, hospital stay duration, recovery scores, and readmission risk across different departments and age groups. The dataset was sourced from Kaggle.
+#### Data Cleaning and Preprocessing
+The dataset was carefully inspected and cleaned using Microsoft Excel to improve data quality and accuracy. The cleaning process included checking for missing values, identifying duplicate records, verifying data types, correcting data formats, and organizing column headings. Date, numerical, and currency fields were formatted appropriately. Finally, the cleaned dataset was converted into an Excel Table to make data management and further analysis easier.
+#### Data Analysis
+Data analysis was performed using PivotTables and PivotCharts in Microsoft Excel. The analysis focused on patient count by gender, age group, department, and visit type. It also examined average treatment cost by treatment type, average length of stay by visit type, average recovery score by department and age group, and readmission risk across different departments and age groups. Charts were created to present the results clearly and identify useful patterns in the healthcare data.
