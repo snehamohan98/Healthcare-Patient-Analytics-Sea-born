@@ -44,7 +44,6 @@ The following data preprocessing steps were performed:
 #### 3. Removing Duplicate Records
 - Selected the dataset and used the Remove Duplicates option in Excel.
 - Checked for duplicate records to avoid repeated entries.
-- Removed duplicate records wherever identified. #### 4. Handling Invalid Values
 #### 4. Handling Invalid Values
 - Checked numerical columns for unexpected or invalid values.
 - Reviewed categorical columns for inconsistent entries.
