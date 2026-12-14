@@ -38,9 +38,9 @@ The following data preprocessing steps were performed:
 - Reviewed the data for inconsistencies and errors.
 - Checked the data types of each column
  #### 2. Handling Missing Values
-- Identified missing and blank values using Excel filters.
-- Used Go To Special → Blanks to locate empty cells.
-- Reviewed the missing values and handled them wherever necessary.
+- checked the dataset for missing values 
+- Used Go To Special → Blanks to identify empty cells
+- no missing values were found in the dataset
 #### 3. Removing Duplicate Records
 - Selected the dataset and used the Remove Duplicates option in Excel.
 - Checked for duplicate records to avoid repeated entries.
