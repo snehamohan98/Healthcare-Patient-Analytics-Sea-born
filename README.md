@@ -164,7 +164,22 @@ The following screenshot shows the developed Healthcare Analytics Dashboard usin
 
 ## Dashboard Preview
 
-![Healthcare Analytics Dashboard](Healthcare_Dashboard.png)
+![Healthcare_dashboard](Healthcare%20dashboard'png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
   
 
