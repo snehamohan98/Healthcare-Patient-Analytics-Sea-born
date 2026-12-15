@@ -59,16 +59,9 @@ The following data preprocessing steps were performed:
 - Created a calculated column using the IF function to categorize treatment costs.
 - Prepared the cleaned dataset for Pivot Table analysis and Power BI visualization.
 #### 7. Creating a Calculated Column
-- Created a new column named Cost Category in the Excel Table.
-- Used the IF function to classify patients based on their Treatment Cost.
-- Categorized treatment costs into three groups: Low Cost, Medium Cost, and High Cost.
-- Applied the formula to automatically classify all records.
-- Used the calculated column for further analysis.
-#### Excel Formula:
-
-```excel
-=IF([@[Treatment Cost]]<10000,"Low Cost",IF([@[Treatment Cost]]<=30000,"Medium Cost","High Cost"))
-```
+- Created a new column named Cost Category in the Excel table.
+- Classified patients based on their treatment cost.
+- Grouped treatment costs into three categories: Low Cost, Medium Cost, and High Cost.
 
 # PHASE 2:  Interactive Dashboard Development Using Power BI
 
