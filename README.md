@@ -159,14 +159,9 @@ Added interactive slicers to enable dynamic filtering and improve dashboard usab
 - Added titles and labels to all visualizations.
 - Adjusted chart sizes, alignment, and spacing.Designed a clean and user-friendly dashboard layout.
 
-#### 7. Dashboard Preview
-The following screenshot shows the developed Healthcare Analytics Dashboard using Microsoft Power BI Desktop.
-
-## Dashboard Preview
-
-![Healthcare Analytics Dashboard](Healthcare _ dashboard.png)
-
-
+#### 7.Conclusion
+The Healthcare Analytics Dashboard was successfully developed using Microsoft Power BI. It provides meaningful insights into patient demographics, treatment costs, department performance, regional distribution, readmission risk, and recovery patterns.
+Interactive slicers allow users to explore the data based on gender, region, and age group. This project helped improve my skills in data visualization, dashboard development, and healthcare data analysis.
 
 
 
