@@ -66,7 +66,74 @@ The following data preprocessing steps were performed:
 - Used the calculated column for further analysis.
 #### Excel Formula:
 
+```excel
 =IF([@[Treatment Cost]]<10000,"Low Cost",IF([@[Treatment Cost]]<=30000,"Medium Cost","High Cost"))
+```
+
+# PHASE 2:  Interactive Dashboard Development Using Power BI
+
+#### 1. Dashboard Overview
+After completing data preprocessing, the cleaned dataset was used to develop an interactive Healthcare Analytics Dashboard using Microsoft Power BI Desktop
+The dashboard was designed to explore:
+
+- Patient demographics
+- Treatment costs
+- Department performance
+- Regional patient distribution
+- Readmission risk
+- Recovery patterns
+
+ The dashboard includes KPI cards, multiple visualizations, interactive slicers, and data filtering features to support effective healthcare data analysis.
+
+ #### 2. KPI Cards
+Created KPI cards using DAX measures to display key healthcare metrics.
+- Total Patients: Created a measure using COUNT to calculate the total number of patients.
+- Total Treatment Cost: Created a measure using SUM to calculate the overall treatment cost.
+- Average Treatment Cost: Created a measure using AVERAGE to calculate the average treatment cost.
+- Average Length of Stay: Created a measure using AVERAGE to calculate the average hospital stay duration.
+
+ #### 3. DAX Measures
+Created DAX measures to calculate key healthcare metrics used in KPI cards and dashboard visualizations.
+##### 1. Total Patients
+```dax
+Total Patients = COUNT('Healthcare'[Patient ID])
+```
+##### 2. Total Treatment Cost
+```dax
+Total Treatment Cost = SUM('Healthcare'[Treatment Cost])
+```
+##### 3. Average Treatment Cost
+```dax
+Average Treatment Cost = AVERAGE('Healthcare'[Treatment Cost])
+```
+##### 4. Average Length of Stay
+```dax
+Average Length of Stay = AVERAGE('Healthcare'[Length of Stay])
+```
+
+#### 4.Dashboard Visualization
+Developed multiple visualizations to analyze patient data and identify key healthcare insights.
+##### 1. Patients by Department –Bar Chart:
+- Used Department on the chart axis.
+- Used Count of Patient ID to calculate the number of patients.
+- Compared patient distribution across different departments.
+- Identified departments with higher and lower patient counts.
+##### 2. Patients by Region – Donut Chart
+- Used Region to categorize patient data.
+- Displayed patient distribution across East, North, South, and West regions.
+- Compared the proportion of patients across different regions.
+##### 3. Readmission Risk by Age – Column Chart
+- Analyzed readmission risk across different age groups.
+- Compared age-wise readmission risk patterns.
+##### 4. Average Treatment Cost by Treatment Type – Bar Chart
+- Compared average treatment costs across different treatment types.
+- Used average treatment cost for cost analysis.
+##### 5. Recovery Score by Department – Bar Chart
+- Analyzed average recovery scores across different departments.
+- Compared department-wise recovery performance.
+
+
+
 
 
   
