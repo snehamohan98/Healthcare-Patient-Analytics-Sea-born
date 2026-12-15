@@ -162,6 +162,10 @@ Added interactive slicers to enable dynamic filtering and improve dashboard usab
 #### 7. Dashboard Preview
 The following screenshot shows the developed Healthcare Analytics Dashboard using Microsoft Power BI Desktop.
 
+## Dashboard Preview
+
+![Healthcare Analytics Dashboard](Healthcare_Dashboard.png)
+
   
 
 
