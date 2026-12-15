@@ -132,6 +132,38 @@ Developed multiple visualizations to analyze patient data and identify key healt
 - Analyzed average recovery scores across different departments.
 - Compared department-wise recovery performance.
 
+  
+#### 5. Interactive Dashboard Features – Slicers
+Added interactive slicers to enable dynamic filtering and improve dashboard usability.
+
+##### 1. Gender Slicer
+- Added a slicer using the Gender field.
+- Included Female and Male options.
+- Enabled gender-wise patient data analysis.
+##### 2. Region Slicer
+- Added a slicer using the Region field.
+- Included East, North, South, and West regions.
+- Enabled region-wise data filtering and analysis.
+##### 3. Age Group Slicer
+- Added a slicer using the Age Group field.
+- Enabled filtering of patient data based on different age groups.
+- Supported age-wise analysis of healthcare metrics.
+##### 4. Interactive Filtering
+- Enabled dynamic filtering of dashboard visualizations using slicers.
+- Allowed users to explore patient data based on selected criteria  
+
+#### 6.Dashboard Design and Formatting
+- Applied a consistent color theme to the dashboard.
+- Added a background image to enhance dashboard appearance.
+- Customized KPI cards with appropriate formatting.
+- Added titles and labels to all visualizations.
+- Adjusted chart sizes, alignment, and spacing.Designed a clean and user-friendly dashboard layout.
+
+#### 7. Dashboard Preview
+The following screenshot shows the developed Healthcare Analytics Dashboard using Microsoft Power BI Desktop.
+
+  
+
 
 
 
